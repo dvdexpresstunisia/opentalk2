@@ -1,0 +1,6 @@
+{
+  "name": "OpenTalk AI - Apprentissage des Langues PWA",
+  "description": "Alternative open-source, 100% gratuite et privacy-first à Talkpal.ai pour l'apprentissage des langues par IA avec stockage local IndexedDB et mode hors-ligne PWA.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
